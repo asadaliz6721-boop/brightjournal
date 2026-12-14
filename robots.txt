@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://asadali6721-boop.github.io/brightjournal/sitemap.xml

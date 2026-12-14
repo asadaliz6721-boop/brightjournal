@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BrightJournal — Ideas for a Calmer, Brighter Life</title>
+  <meta name="description" content="BrightJournal shares thoughtful ideas on slow living, mindful mornings, creativity and creating a calm workspace.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://asadali6721-boop.github.io/brightjournal/">
+  <meta property="og:title" content="BrightJournal — Ideas for a Calmer, Brighter Life">
+  <meta property="og:description" content="Thoughtful stories for everyday living.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">✿</span> BrightJournal</a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="active" href="index.html">Home</a><a href="#articles">Blog</a>
+    <a href="about.html">About</a><a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">A LITTLE SPACE TO BREATHE</p>
+      <h1>Make room for<br><em>the good things.</em></h1>
+      <p class="lead">Gentle inspiration, practical ideas and thoughtful stories for a calmer, brighter everyday life.</p>
+      <a class="button" href="#articles">Explore the journal <span>→</span></a>
+    </div>
+    <div class="hero-art" role="img" aria-label="A quiet morning with a cup of tea and leafy branches">
+      <div class="sun"></div><div class="leaf leaf-one"></div><div class="leaf leaf-two"></div>
+      <div class="cup"><div class="tea"></div></div><div class="saucer"></div>
+      <span class="art-note">slow down<br>and notice</span>
+    </div>
+  </section>
+
+  <section class="wrap intro-row">
+    <div><p class="eyebrow">THE BRIGHT SIDE OF EVERYDAY</p><h2>Small shifts.<br><em>Meaningful days.</em></h2></div>
+    <p class="intro-text">Life doesn't need to be louder or busier to feel full. Find simple ways to live with more intention, make space for creativity and enjoy the moments already around you.</p>
+  </section>
+
+  <section class="wrap articles-section" id="articles">
+    <div class="section-heading"><div><p class="eyebrow">FRESH FROM THE JOURNAL</p><h2>Stories to settle into</h2></div>
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search articles…" aria-label="Search articles"></label>
+    </div>
+    <div class="category-row" aria-label="Filter articles">
+      <button class="chip selected" data-filter="all">All stories</button>
+      <button class="chip" data-filter="Slow Living">Slow living</button>
+      <button class="chip" data-filter="Mindfulness">Mindfulness</button>
+      <button class="chip" data-filter="Creativity">Creativity</button>
+    </div>
+    <div class="article-grid" id="articleGrid">
+      <article class="article-card" data-category="Slow Living" data-search="finding balance guide slow living">
+        <div class="article-art art-green"><span>01 / SLOW LIVING</span><b>Less rush.<br>More life.</b><i>☼</i></div>
+        <div class="card-body"><p class="meta">SLOW LIVING · 5 MIN READ</p><h3>Finding Balance: A Guide to Slow Living</h3><p>Simple ways to make your days feel less hurried and more your own.</p><a href="articles/finding-balance.html">Read the story →</a></div>
+      </article>
+      <article class="article-card" data-category="Mindfulness" data-search="art mindful morning routine">
+        <div class="article-art art-lilac"><span>02 / MINDFULNESS</span><b>Begin<br>gently.</b><i>☾</i></div>
+        <div class="card-body"><p class="meta">MINDFULNESS · 4 MIN READ</p><h3>The Art of Mindful Mornings</h3><p>A kinder morning routine built around attention, not perfection.</p><a href="articles/mindful-mornings.html">Read the story →</a></div>
+      </article>
+      <article class="article-card" data-category="Creativity" data-search="creating calm workspace creativity desk">
+        <div class="article-art art-peach"><span>03 / CREATIVITY</span><b>A space<br>to think.</b><i>✳</i></div>
+        <div class="card-body"><p class="meta">CREATIVITY · 6 MIN READ</p><h3>Creating a Calm Workspace</h3><p>Thoughtful details that help your space support your best ideas.</p><a href="articles/calm-workspace.html">Read the story →</a></div>
+      </article>
+    </div>
+    <p class="empty-state" id="emptyState" hidden>No stories match that search. Try another word.</p>
+  </section>
+  <section class="newsletter wrap"><div><p class="eyebrow">A NOTE FOR YOUR INBOX</p><h2>A little brightness,<br><em>now and then.</em></h2><p>Our newsletter form is a design placeholder. Connect a mailing-list service before collecting subscriptions.</p></div><a class="button button-light" href="contact.html">Get in touch <span>→</span></a></section>
+</main>
+<footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">✿</span> BrightJournal</a><p>Thoughtful stories for everyday living.</p><div class="footer-links"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy</a><a href="disclaimer.html">Disclaimer</a></div><small>© <span id="year"></span> BrightJournal. All rights reserved.</small></footer>
+</body></html>
